@@ -1,0 +1,19 @@
+# cell 6
+{'sampled': 50000, 'non-empty': 49953, 'deduplicated': 49907}
+rating               0.000
+title                0.000
+text                 0.000
+parent_asin          0.000
+user_id              0.000
+timestamp            0.000
+helpful_vote         0.000
+verified_purchase    0.000
+product              0.000
+store                0.073
+words                0.000
+date                 0.000
+year                 0.000
+label                0.000
+group                0.000
+dtype: float64
+

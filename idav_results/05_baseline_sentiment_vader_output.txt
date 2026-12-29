@@ -1,0 +1,16 @@
+# cell 12
+              precision    recall  f1-score   support
+
+    negative       0.70      0.48      0.57     10321
+     neutral       0.12      0.16      0.14      4019
+    positive       0.84      0.89      0.87     35567
+
+    accuracy                           0.74     49907
+   macro avg       0.55      0.51      0.52     49907
+weighted avg       0.75      0.74      0.74     49907
+
+Balanced accuracy: 0.508217518295177
+Cohen's kappa: 0.4015106614512537
+Always-positive accuracy: 0.7126655579377642
+Spearman: SignificanceResult(statistic=np.float64(0.5131913377982572), pvalue=np.float64(0.0))
+

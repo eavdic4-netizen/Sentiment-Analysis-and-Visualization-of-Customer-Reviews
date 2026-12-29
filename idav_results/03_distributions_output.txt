@@ -1,0 +1,3 @@
+# cell 8
+KruskalResult(statistic=np.float64(373.0053092956264), pvalue=np.float64(1.0067606353179524e-81))
+
