@@ -8,7 +8,7 @@ Subset: All_Beauty, random sample of 50,000 reviews (seed 42), before cleaning.
     jupyter notebook XX.ipynb   # Run All; downloads data into data/
     streamlit run app.py                       # after the notebook has finished
  
-## Contributions (edit to match who really did what)
+## Contributions 
 | Member | Part |
 |---|---|
 | Ena Avdić |  |
