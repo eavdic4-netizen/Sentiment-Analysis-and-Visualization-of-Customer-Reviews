@@ -1,0 +1,14 @@
+# data (keep only the README)
+data/*
+!data/README.md
+*.jsonl.gz
+disagreements_to_code.csv
+
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+
+# Colab dashboard files
+cloudflared
+*.log
+nohup.out
